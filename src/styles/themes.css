@@ -1,0 +1,489 @@
+/* 1. 픽셀 GUI - 1984: 매킨토시 */
+[data-theme="pixel-gui"] {
+  --bg-primary: #c0c0c0;
+  --bg-secondary: #ffffff;
+  --text-primary: #000000;
+  --text-secondary: #000000;
+  --border-color: #000000;
+  --card-bg: #ffffff;
+  --shadow: 2px 2px 0px #000000;
+  --font-family: 'Courier New', monospace;
+  --border-radius-select: 0;
+}
+
+[data-theme="pixel-gui"] body {
+  background: #c0c0c0;
+  image-rendering: pixelated;
+  font-family: 'Courier New', monospace;
+}
+
+[data-theme="pixel-gui"] .city-select {
+  border: 2px solid #000000;
+  box-shadow: 4px 4px 0px #000000;
+  border-radius: 0;
+}
+
+[data-theme="pixel-gui"] .card {
+  background: var(--card-bg);
+  border: 2px solid var(--border-color);
+  box-shadow: var(--shadow);
+  border-radius: 0;
+}
+
+[data-theme="pixel-gui"] .card:hover {
+  box-shadow: 4px 4px 0px #000000;
+}
+
+[data-theme="pixel-gui"] .weather-icon-wrapper svg {
+  stroke-width: 3;
+  filter: drop-shadow(2px 2px 0px black);
+}
+
+/* 2. 16색 데스크톱 - 1986: 애플 IIgs */
+[data-theme="16color"] {
+  --bg-primary: #ffffff;
+  --bg-secondary: #ffff00;
+  --text-primary: #000000;
+  --text-secondary: #0000ff;
+  --border-color: #000000;
+  --card-bg: #ffffff;
+  --accent-1: #ff0000;
+  --accent-2: #00ff00;
+  --accent-3: #0000ff;
+  --shadow: 4px 4px 0px #000000;
+  --border-radius-select: 0;
+}
+
+[data-theme="16color"] body {
+  background: linear-gradient(135deg, #ffff00 0%, #00ffff 100%);
+  font-weight: bold;
+}
+
+[data-theme="16color"] .city-select {
+  background: #ffffff;
+  border: 3px solid #000000;
+  box-shadow: 6px 6px 0px #000000;
+  border-radius: 0;
+}
+
+[data-theme="16color"] .card {
+  background: var(--card-bg);
+  border: 3px solid var(--border-color);
+  box-shadow: var(--shadow);
+  border-radius: 0;
+}
+
+[data-theme="16color"] .card:hover {
+  box-shadow: 6px 6px 0px #000000;
+}
+
+[data-theme="16color"] .weather-icon-wrapper svg {
+  stroke-width: 3;
+  color: #ff00ff;
+  filter: drop-shadow(2px 2px 0px #000000);
+}
+
+/* 3. 플래티넘 3D - 1997: 맥 OS 8 */
+[data-theme="platinum"] {
+  --bg-primary: #d0d0d0;
+  --bg-secondary: #e8e8e8;
+  --text-primary: #000000;
+  --text-secondary: #333333;
+  --border-color: #808080;
+  --card-bg: linear-gradient(180deg, #f0f0f0 0%, #d0d0d0 100%);
+  --shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5), 0 2px 4px rgba(0, 0, 0, 0.3);
+  --border-radius-select: 4px;
+}
+
+[data-theme="platinum"] body {
+  background: #d0d0d0;
+}
+
+[data-theme="platinum"] .card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow);
+  border-radius: 4px;
+}
+
+[data-theme="platinum"] .city-select {
+  background: linear-gradient(180deg, #ffffff 0%, #e0e0e0 100%);
+  border: 1px solid #808080;
+  box-shadow: inset 0 1px 0 #ffffff, 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+[data-theme="platinum"] .card:hover {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5), 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+[data-theme="platinum"] .weather-icon-wrapper svg {
+  stroke-width: 2;
+  color: #333;
+  filter: drop-shadow(1px 1px 0px white);
+}
+
+/* 4. 아쿠아 UI - 2001: 맥 OS X */
+[data-theme="aqua"] {
+  --bg-primary: linear-gradient(180deg, #a0c0e0 0%, #6080a0 100%);
+  --bg-secondary: rgba(255, 255, 255, 0.8);
+  --text-primary: #000000;
+  --text-secondary: #333333;
+  --border-color: rgba(255, 255, 255, 0.5);
+  --card-bg: rgba(255, 255, 255, 0.9);
+  --shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  --border-radius-select: 20px;
+}
+
+[data-theme="aqua"] body {
+  background: var(--bg-primary);
+}
+
+[data-theme="aqua"] .city-select {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 20px;
+  color: #000000;
+}
+
+[data-theme="aqua"] .card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow);
+  border-radius: 8px;
+}
+
+[data-theme="aqua"] .weather-icon-wrapper svg {
+  stroke-width: 1.5;
+  color: #007aff;
+  filter: drop-shadow(0 0 8px rgba(0, 122, 255, 0.6));
+}
+
+[data-theme="aqua"] .footer-info a {
+  color: #0051a8;
+  font-weight: 700;
+}
+
+[data-theme="aqua"] .footer-info a:hover {
+  color: #003d7a;
+}
+
+/* 5. 스큐어모피즘 - 2007: iOS 6 */
+[data-theme="skeuomorphism"] {
+  --bg-primary: #e8e8e8;
+  --bg-secondary: #f5f5f5;
+  --text-primary: #000000;
+  --text-secondary: #333333;
+  --border-color: #cccccc;
+  --card-bg: linear-gradient(180deg, #ffffff 0%, #e8e8e8 100%);
+  --shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8),
+    0 4px 8px rgba(0, 0, 0, 0.2),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.1);
+  --border-radius-select: 12px;
+}
+
+[data-theme="skeuomorphism"] body {
+  background: var(--bg-primary);
+}
+
+[data-theme="skeuomorphism"] .city-select {
+  background: linear-gradient(180deg, #ffffff 0%, #e8e8e8 100%);
+  border: 1px solid #cccccc;
+  box-shadow: inset 0 1px 0 #ffffff, 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+[data-theme="skeuomorphism"] .card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow);
+  border-radius: 12px;
+}
+
+[data-theme="skeuomorphism"] .card:hover {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8),
+    0 6px 12px rgba(0, 0, 0, 0.3),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.1);
+}
+
+[data-theme="skeuomorphism"] .weather-icon-wrapper svg {
+  stroke-width: 2;
+  color: #444;
+  filter: drop-shadow(1px 1px 0px white);
+}
+
+/* 6. 플랫 디자인 - 2012: 윈도우 8 */
+[data-theme="flat"] {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f0f0f0;
+  --text-primary: #000000;
+  --text-secondary: #666666;
+  --border-color: #e0e0e0;
+  --card-bg: #ffffff;
+  --accent: #0078d4;
+  --shadow: none;
+  --border-radius-select: 0;
+}
+
+[data-theme="flat"] body {
+  background: var(--bg-primary);
+}
+
+[data-theme="flat"] .card {
+  background: var(--card-bg);
+  border: 2px solid var(--border-color);
+  box-shadow: var(--shadow);
+  border-radius: 0;
+}
+
+[data-theme="flat"] .card:hover {
+  border-color: var(--accent, #0078d4);
+}
+
+[data-theme="flat"] .weather-icon-wrapper svg {
+  stroke-width: 1.5;
+  color: #0078d4;
+}
+
+/* 7. 메터리얼 디자인 - 2014: 구글 */
+[data-theme="material"] {
+  --bg-primary: #f5f5f5;
+  --bg-secondary: #ffffff;
+  --text-primary: #212121;
+  --text-secondary: #757575;
+  --border-color: transparent;
+  --card-bg: #ffffff;
+  --accent: #2196f3;
+  --shadow: 0 2px 4px rgba(0, 0, 0, 0.1), 0 4px 8px rgba(0, 0, 0, 0.1);
+  --border-radius-select: 4px;
+}
+
+[data-theme="material"] body {
+  background: var(--bg-primary);
+}
+
+[data-theme="material"] .city-select {
+  background: #ffffff;
+  border: none;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  border-radius: 4px;
+}
+
+[data-theme="material"] .card {
+  background: var(--card-bg);
+  border: none;
+  box-shadow: var(--shadow);
+  border-radius: 4px;
+}
+
+[data-theme="material"] .card:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15), 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+[data-theme="material"] .weather-icon-wrapper svg {
+  stroke-width: 2;
+  color: #2196f3;
+}
+
+/* 8. 다크 모노라인 - 2019: 다크모드 */
+[data-theme="dark-monoline"] {
+  --bg-primary: #0a0a0a;
+  --bg-secondary: #1a1a1a;
+  --text-primary: #ffffff;
+  --text-secondary: #a0a0a0;
+  --border-color: #333333;
+  --card-bg: #1a1a1a;
+  --shadow: 0 0 0 1px var(--border-color);
+  --border-radius-select: 0;
+}
+
+[data-theme="dark-monoline"] body {
+  background: var(--bg-primary);
+}
+
+[data-theme="dark-monoline"] .city-select {
+  background: #1a1a1a;
+  border: 1px solid #333333;
+  color: #ffffff;
+  border-radius: 0;
+}
+
+[data-theme="dark-monoline"] .card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow);
+  border-radius: 0;
+}
+
+[data-theme="dark-monoline"] .card:hover {
+  border-color: #555555;
+}
+
+[data-theme="dark-monoline"] .weather-icon-wrapper svg {
+  stroke-width: 1.5;
+  color: white;
+}
+
+/* 9. 글래스모피즘 - 2020: 맥OS 빅서 */
+[data-theme="glassmorphism"] {
+  --bg-primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --bg-secondary: rgba(255, 255, 255, 0.15);
+  --text-primary: #ffffff;
+  --text-secondary: rgba(255, 255, 255, 0.9);
+  --border-color: rgba(255, 255, 255, 0.18);
+  --card-bg: rgba(255, 255, 255, 0.15);
+  --shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  --border-radius-select: 20px;
+}
+
+[data-theme="glassmorphism"] body {
+  background: var(--bg-primary);
+}
+
+[data-theme="glassmorphism"] .card {
+  background: var(--card-bg);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow);
+  border-radius: 20px;
+}
+
+[data-theme="glassmorphism"] .weather-icon-wrapper svg {
+  stroke-width: 1.5;
+  color: white;
+  filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.5));
+}
+
+/* 10. 뉴브루탈리즘 - 2021: 피그마 */
+[data-theme="neubrutalism"] {
+  --bg-primary: #ff6b6b;
+  --bg-secondary: #4ecdc4;
+  --text-primary: #000000;
+  --text-secondary: #000000;
+  --border-color: #000000;
+  --card-bg: #ffffff;
+  --shadow: 8px 8px 0px #000000;
+  --border-radius-select: 0;
+}
+
+[data-theme="neubrutalism"] body {
+  background: var(--bg-primary);
+}
+
+[data-theme="neubrutalism"] .city-select {
+  border: 4px solid #000000;
+  box-shadow: 6px 6px 0px #000000;
+  border-radius: 0;
+  background: #ffffff;
+}
+
+[data-theme="neubrutalism"] .card {
+  background: var(--card-bg);
+  border: 4px solid var(--border-color);
+  box-shadow: var(--shadow);
+  border-radius: 0;
+}
+
+[data-theme="neubrutalism"] .card:hover {
+  box-shadow: 12px 12px 0px #000000;
+  transform: translate(-4px, -4px);
+}
+
+[data-theme="neubrutalism"] .weather-icon-wrapper svg {
+  stroke-width: 2.5;
+  color: black;
+  filter: drop-shadow(2px 2px 0px #000);
+}
+
+@media (max-width: 768px) {
+  [data-theme="neubrutalism"] .theme-tabs {
+    padding: 15px 20px 20px 20px;
+  }
+
+  [data-theme="neubrutalism"] .theme-tab {
+    width: calc(33.33% - 16px);
+    min-width: 80px;
+    border-width: 3px;
+    box-shadow: 4px 4px 0px #000;
+    padding: 6px 4px;
+  }
+
+  [data-theme="neubrutalism"] .theme-tab.active {
+    box-shadow: 4px 4px 0px #000;
+  }
+}
+
+/* 11. 리퀴드 글래스 - 2025: iOS 26 */
+[data-theme="liquid-glass"] {
+  --bg-primary: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+  --bg-secondary: rgba(255, 255, 255, 0.1);
+  --text-primary: #ffffff;
+  --text-secondary: rgba(255, 255, 255, 0.9);
+  --border-color: rgba(255, 255, 255, 0.2);
+  --card-bg: rgba(255, 255, 255, 0.1);
+  --shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  --border-radius-select: 24px;
+}
+
+[data-theme="liquid-glass"] body {
+  background: var(--bg-primary);
+  background-size: 200% 200%;
+  animation: gradientShift 10s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+[data-theme="liquid-glass"] .card {
+  background: var(--card-bg);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow);
+  border-radius: 24px;
+  position: relative;
+  overflow: hidden;
+}
+
+[data-theme="liquid-glass"] .card::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+  animation: liquidMove 8s ease-in-out infinite;
+}
+
+@keyframes liquidMove {
+
+  0%,
+  100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+
+  33% {
+    transform: translate(30px, -30px) rotate(120deg);
+  }
+
+  66% {
+    transform: translate(-30px, 30px) rotate(240deg);
+  }
+}
+
+[data-theme="liquid-glass"] .weather-icon-wrapper svg {
+  stroke-width: 1.2;
+  color: white;
+  filter: drop-shadow(0 0 15px rgba(255, 255, 255, 0.8));
+}

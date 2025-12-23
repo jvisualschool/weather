@@ -1,0 +1,136 @@
+.daily-forecast {
+  background: var(--card-bg, #ffffff);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: var(--shadow, 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06));
+  border: 1px solid var(--border-color, #e2e8f0);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.daily-forecast:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover, 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06));
+}
+
+.daily-forecast h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: var(--text-primary, #1a202c);
+}
+
+.daily-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.daily-item {
+  display: grid;
+  grid-template-columns: 120px 1fr auto auto;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 15px;
+  background: var(--bg-secondary, #f7fafc);
+  border-radius: 8px;
+  transition: transform 0.2s, background 0.2s;
+  border: 1px solid var(--border-color, #e2e8f0);
+}
+
+.daily-item:hover {
+  transform: translateX(5px);
+  background: var(--bg-secondary-hover, #edf2f7);
+}
+
+.daily-date {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary, #1a202c);
+}
+
+.daily-weather {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.daily-icon {
+  width: 50px;
+  height: 50px;
+}
+
+.daily-description {
+  font-size: 0.95rem;
+  text-transform: capitalize;
+  color: var(--text-secondary, #4a5568);
+}
+
+.daily-temps {
+  display: flex;
+  gap: 15px;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.daily-max {
+  color: #e53e3e;
+}
+
+.daily-min {
+  color: #3182ce;
+}
+
+.daily-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 0.85rem;
+  color: var(--text-secondary, #718096);
+  text-align: right;
+}
+
+.daily-pop {
+  color: #3182ce;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+}
+
+.daily-humidity {
+  color: #805ad5;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+}
+
+@media (max-width: 968px) {
+  .daily-item {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .daily-weather {
+    justify-content: center;
+  }
+
+  .daily-info {
+    text-align: center;
+    flex-direction: row;
+    justify-content: center;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .daily-item {
+    padding: 12px 15px;
+  }
+
+  .daily-icon {
+    width: 40px;
+    height: 40px;
+  }
+}

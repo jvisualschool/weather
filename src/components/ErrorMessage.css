@@ -1,0 +1,81 @@
+.error-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  padding: 20px;
+}
+
+.error-card {
+  background: var(--card-bg, #ffffff);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 40px;
+  max-width: 600px;
+  text-align: center;
+  color: var(--text-primary, #1a202c);
+  box-shadow: var(--shadow, 0 8px 32px 0 rgba(31, 38, 135, 0.37));
+  border: 1px solid var(--border-color, rgba(255, 255, 255, 0.18));
+}
+
+.error-icon {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #e53e3e;
+}
+
+.error-card h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: var(--text-primary, #1a202c);
+}
+
+.error-card p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  color: var(--text-secondary, #718096);
+}
+
+.error-instructions {
+  text-align: left;
+  background: var(--bg-secondary, rgba(255, 255, 255, 0.1));
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 20px;
+  border: 1px solid var(--border-color, rgba(255, 255, 255, 0.2));
+}
+
+.error-instructions h3 {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  color: var(--text-primary, #1a202c);
+}
+
+.error-instructions ol {
+  padding-left: 20px;
+}
+
+.error-instructions li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.error-instructions code {
+  background: var(--bg-secondary, rgba(0, 0, 0, 0.1));
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: 'Courier New', monospace;
+  color: var(--text-primary, #1a202c);
+}
+
+.error-instructions a {
+  color: var(--accent, #3182ce);
+  text-decoration: underline;
+}
+
+.error-instructions a:hover {
+  color: var(--accent-hover, #2c5aa0);
+}
+
