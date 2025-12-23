@@ -6,6 +6,10 @@
 [![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev)
 [![OpenWeather](https://img.shields.io/badge/OpenWeather-E96E50?style=for-the-badge&logo=openweather&logoColor=white)](https://openweathermap.org)
 
+## 🚀 라이브 데모
+
+**[👉 지금 바로 체험하기](https://jvibeschool.org/WEATHER/)**
+
 ## 🎨 주요 기능
 
 ### 🎭 11가지 디자인 테마
